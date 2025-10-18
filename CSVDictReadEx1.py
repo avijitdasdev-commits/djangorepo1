@@ -12,4 +12,8 @@ with open("D:\\EDITPLUS\\NOTES\\student.csv","r")as fp:
 		print()
 	print("-" * 50)
 	# git Hub Modyfing
-	
+	# add new futures
+
+	print("-" * 50)
+	print("-" * 50)
+	print("-" * 50)
